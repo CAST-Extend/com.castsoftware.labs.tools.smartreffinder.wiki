@@ -49,15 +49,9 @@ NB: If several patterns need to be searched for, then user needs to create more 
 In this case, users should edit the global configuration file **tools.xml** located in the extension main folder and add entries for the new files like below (please note that XML attribute "order", which means execution order, must be updated too for each subsequent script) : 
 
 <p>&lt;ReferencePatterns slice="0"&gt;
-	<p align="right">&lt;RefPattern id="findMatches" order = "1" file="SmartRefFinder\smart_ref_finder.properties"/&gt;
-	<p align="right">&lt;RefPattern id="findOtherMatches" order = "2" file="SmartRefFinder\smart_ref_finder2.properties"/&gt;
+<p align="center">&lt;RefPattern id="findMatches" order = "1" file="SmartRefFinder\smart_ref_finder.properties"/&gt;
+<p align="center">&lt;RefPattern id="findOtherMatches" order = "2" file="SmartRefFinder\smart_ref_finder2.properties"/&gt;
 <p>&lt;/ReferencePatterns&gt;
-
-<a name="Operation"></a>
-# Operation instructions
-
-<a name="preparation"></a>
-## Source preparation and analysis configuration instructions
 
 <a name="Analysis"></a>
 ## Analysis processing
