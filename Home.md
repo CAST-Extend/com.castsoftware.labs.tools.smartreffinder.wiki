@@ -45,7 +45,8 @@ If user is not familiar with the syntax of Smart Reference Finder property files
 4. fixing the configuration until results are satisfying
 5. saving the configuration to file smart_ref_finder.properties
 
-NB: If several patterns need to be searched for, then you need to create more property files in subfolder SmartRefFinder (for example : smart_ref_pattern_2.properties). In this case, be sure to edit the global configuration file **tools.xml** located in the extension main folder and add these files like below (please note that the XML attribute "order", which means execution order, must be updated for each subsequent script : 
+NB: If several patterns need to be searched for, then user needs to create more property files in subfolder SmartRefFinder (for example : smart_ref_pattern_2.properties). 
+In this case, users should edit the global configuration file **tools.xml** located in the extension main folder and add entries for the new files like below (please note that XML attribute "order", which means execution order, must be updated too for each subsequent script) : 
 `<ReferencePatterns slice="0">`
 	`<RefPattern id="findMatches" order = "1" file="SmartRefFinder\smart_ref_finder.properties"/>`
 	`<RefPattern id="findOtherMatches" order = "2" file="SmartRefFinder\smart_ref_finder2.properties"/>`
